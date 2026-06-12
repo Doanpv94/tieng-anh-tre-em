@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khóa Học Tiếng Anh 5-6 Tuổi Ở Quê - Tiếp Cận Tự Nhiên Cho Trẻ</title>
+  <meta name="description" content="Khóa học tiếng Anh theo phương pháp mới giúp trẻ 5-6 tuổi ở quê tự tin nói tiếng Anh tự nhiên trước khi vào lớp 1. Bố mẹ không biết tiếng Anh vẫn đồng hành được cùng con.">
+  <meta name="keywords" content="học tiếng anh trẻ em, tiếng anh 5 tuổi, tiếng anh 6 tuổi, tiếng anh ở quê, tiếng anh phản xạ tự nhiên">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER (Thanh điều hướng)
+       ========================================================================== -->
+  <header class="main-header">
+    <div class="container header-container">
+      <!-- Logo vẽ bằng SVG sắc nét -->
+      <a href="#" class="logo" id="mainLogo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+          <circle cx="25" cy="30" r="18" fill="#006738" />
+          <path d="M17 30 L22 35 L33 24" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="33" cy="22" r="6" fill="#e31c79" />
+          <text x="55" y="32" font-family="'Sora', sans-serif" font-size="16" font-weight="800" fill="#006738">GLOBAL</text>
+          <text x="55" y="46" font-family="'Sora', sans-serif" font-size="12" font-weight="700" fill="#e31c79">CONNECT ACADEMY</text>
+        </svg>
+      </a>
+
+      <!-- Menu Điều Hướng -->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#problems" class="active">Nỗi lo phụ huynh</a></li>
+          <li><a href="#epiphany">Sự thật học tiếng Anh</a></li>
+          <li><a href="#solution">Phương pháp mới</a></li>
+          <li><a href="#roadmap">Lộ trình học</a></li>
+          <li><a href="#testimonials">Cảm nhận</a></li>
+          <li><a href="#faq">Hỏi & Đáp</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hành động nổi bật -->
+      <div class="header-actions">
+        <a href="#registration" class="btn btn-nav-study scroll-to-register">HỌC TIẾNG ANH</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO BANNER SECTION (Bố cục đặc trưng với viền chéo hồng)
+       ========================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-grid">
+      <!-- Cột Nội dung bên trái -->
+      <div class="hero-content">
+        <span class="hero-badge">Dành cho trẻ 5 - 6 tuổi ở quê</span>
+        <h1 class="hero-title">ĐỪNG ĐỂ CON Ở QUÊ THUA KÉM TRẺ THÀNH PHỐ NGAY TỪ VẠCH XUẤT PHÁT LỚP 1!</h1>
+        <p class="hero-desc">
+          Giúp con 5-6 tuổi tự tin nghe hiểu và phản xạ tiếng Anh tự nhiên trước khi bước vào lớp 1. Bố mẹ không biết tiếng Anh vẫn đồng hành cùng con dễ dàng chỉ với 15 phút mỗi ngày tại nhà nhờ phương pháp tiếp cận tự nhiên như tiếng mẹ đẻ.
+        </p>
+        <a href="#registration" class="btn btn-pink scroll-to-register">ĐĂNG KÝ HỌC THỬ MIỄN PHÍ</a>
+      </div>
+
+      <!-- Cột Ảnh bên phải (Sử dụng ảnh được generate sẵn) -->
+      <div class="hero-image-wrapper">
+        <img src="images/hero_banner_boy.png" alt="Bé trai 5-6 tuổi vui vẻ học tiếng Anh" width="500" height="480">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       REGISTER FORM SECTION (Form đè lên dưới banner)
+       ========================================================================== -->
+  <section class="registration-form-section" id="registration">
+    <div class="container">
+      <div class="register-form-container">
+        <h3>ĐĂNG KÝ NHẬN TƯ VẤN LỘ TRÌNH & 2 BUỔI HỌC THỬ MIỄN PHÍ</h3>
+        <form class="register-form" id="heroRegisterForm">
+          <div class="form-group">
+            <input type="text" id="parentName" placeholder="Tên phụ huynh / học viên*" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="parentPhone" placeholder="Số điện thoại Zalo*" required>
+          </div>
+          <div class="form-group">
+            <select id="childYear" required>
+              <option value="" disabled selected>Năm sinh của con*</option>
+              <option value="2020">Con sinh năm 2020 (6 tuổi)</option>
+              <option value="2021">Con sinh năm 2021 (5 tuổi)</option>
+              <option value="other">Độ tuổi khác</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <input type="text" id="province" placeholder="Tỉnh / Thành phố">
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Địa chỉ Email">
+          </div>
+          <div class="form-group">
+            <input type="text" id="district" placeholder="Phường / Xã / Thị trấn">
+          </div>
+          
+          <div class="form-terms">
+            <input type="checkbox" id="termsCheck" checked required style="width: auto; margin-right: 10px;">
+            <label for="termsCheck">Tôi đồng ý nhận thông tin tư vấn học tập và đồng ý với chính sách bảo mật của học viện.</label>
+          </div>
+          
+          <div class="form-submit-btn-wrapper">
+            <button type="submit" class="btn btn-green">ĐĂNG KÝ TƯ VẤN</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROMO SECTION (2 Banner ưu đãi nhỏ nằm ngang)
+       ========================================================================== -->
+  <section class="promo-section">
+    <div class="container promo-grid">
+      <!-- Card Ưu đãi 1 -->
+      <div class="promo-card promo-card-pink">
+        <div class="promo-icon">🎁</div>
+        <div class="promo-text">
+          <h4>HOẠT ĐỘNG & CHƯƠNG TRÌNH ƯU ĐÃI ĐANG DIỄN RA</h4>
+          <p>Tặng ngay bộ thẻ học từ vựng Flashcard thông minh trị giá 150.000đ khi đăng ký học thử trong tuần này.</p>
+        </div>
+      </div>
+      <!-- Card Ưu đãi 2 -->
+      <div class="promo-card promo-card-green">
+        <div class="promo-icon">⭐</div>
+        <div class="promo-text">
+          <h4>KỶ NIỆM VÌ GIÁO DỤC VÙNG QUÊ</h4>
+          <p>Học thử miễn phí - Nhận lộ trình chuẩn hóa phát âm và quà tặng học tập đặc biệt cho bé.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       VIDEO INTRO SECTION (Youtube Video Showcase)
+       ========================================================================== -->
+  <section class="video-section section-padding">
+    <div class="container">
+      <h2 class="section-title">QUAN SÁT CON HỌC TẬP TỰ NHIÊN</h2>
+      <p class="section-subtitle">Hãy dành 2 phút xem cách một đứa trẻ nhút nhát ở quê đã tự tin phản xạ tiếng Anh như thế nào sau 12 tuần học tập.</p>
+      
+      <div class="video-wrapper lazy-video" data-src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1360807022564300%2F&show_text=false&width=560&autoplay=1">
+        <div class="video-placeholder">
+          <div class="video-play-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+          </div>
+          <div class="video-placeholder-info">NHẤP ĐỂ XEM BÉ PHẢN XẠ TIẾNG ANH TỰ NHIÊN</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROBLEMS SECTION (Nỗi đau của phụ huynh)
+       ========================================================================== -->
+  <section class="problems-section section-padding" id="problems">
+    <div class="container">
+      <h2 class="section-title text-center">Có Phải Bố Mẹ Đang Lo Lắng Những Điều Này Cho Con?</h2>
+      <p class="section-subtitle text-center">Chúng tôi thấu hiểu những băn khoăn rất thực tế của phụ huynh khi muốn đầu tư tiếng Anh cho con ở vùng quê.</p>
+
+      <div class="problems-grid">
+        <!-- Nỗi đau 1 -->
+        <div class="problem-card">
+          <div class="problem-header">
+            <div class="problem-icon">1</div>
+            <h3>Sợ con thua thiệt so với trẻ thành phố</h3>
+          </div>
+          <div class="problem-body">
+            <p>Bố mẹ luôn lo lắng vì trẻ thành phố được tiếp cận tiếng Anh từ rất sớm. Bố mẹ sợ con mình bị bỏ lại phía sau và mất đi những cơ hội tốt trong tương lai chỉ vì sinh ra ở vùng quê.</p>
+            <div class="problem-scenario">
+              <strong>Thực tế so sánh:</strong>
+              Cùng tuổi lên 6, một đứa trẻ thành phố đã có thể giao tiếp, hát và phản xạ tiếng Anh tự nhiên. Trong khi con mình chưa từng nói được một câu tiếng Anh hoàn chỉnh nào.
+            </div>
+          </div>
+        </div>
+
+        <!-- Nỗi đau 2 -->
+        <div class="problem-card">
+          <div class="problem-header">
+            <div class="problem-icon">2</div>
+            <h3>Chuẩn bị vào lớp 1 nhưng chưa biết một chữ tiếng Anh</h3>
+          </div>
+          <div class="problem-body">
+            <p>Con sắp bước vào môi trường tiểu học mới mẻ. Bố mẹ sợ con bị ngợp, không theo kịp các bạn học sinh khác đã được chuẩn bị trước, khiến con sợ hãi và tự ti ngay những ngày đầu cấp.</p>
+            <div class="problem-scenario">
+              <strong>Hình ảnh ngày khai giảng:</strong>
+              Cô giáo hỏi "Who is your name?", các bạn xung quanh đều hào hứng giơ tay trả lời. Còn con mình rụt rè cúi đầu im lặng. Bố mẹ đứng ngoài cửa lớp lòng quặn thắt thương con.
+            </div>
+          </div>
+        </div>
+
+        <!-- Nỗi đau 3 -->
+        <div class="problem-card">
+          <div class="problem-header">
+            <div class="problem-icon">3</div>
+            <h3>Con lên cấp 2 mới học nghiêm túc thì đã quá muộn</h3>
+          </div>
+          <div class="problem-body">
+            <p>Nhiều phụ huynh ở quê có tư duy "chờ lớn rồi học". Nhưng lúc đó con đã qua giai đoạn vàng phát triển ngôn ngữ của não bộ. Việc học trở nên vô cùng vất vả, khó sửa phát âm sai và tốn tiền học thêm gấp 10 lần.</p>
+            <div class="problem-scenario">
+              <strong>Tiếc nuối của bố mẹ:</strong>
+              "Khi còn nhỏ, con nghe là nói được rất nhanh. Lớn lên học chép ngữ pháp mãi vẫn không mở miệng nói được một câu. Biết thế cho con học sớm."
+            </div>
+          </div>
+        </div>
+
+        <!-- Nỗi đau 4 -->
+        <div class="problem-card">
+          <div class="problem-header">
+            <div class="problem-icon">4</div>
+            <h3>Bố mẹ không biết tiếng Anh nên không thể kèm con</h3>
+          </div>
+          <div class="problem-body">
+            <p>Bố mẹ ở quê thường bận rộn làm lụng và không rành ngoại ngữ. Muốn dạy con học mà mình phát âm còn sai, cảm thấy mặc cảm, lo lắng và bất lực mỗi khi con hỏi bài.</p>
+            <div class="problem-scenario">
+              <strong>Câu chuyện buổi tối:</strong>
+              Con cầm quyển sách hỏi: "Mẹ ơi từ này đọc thế nào?". Mẹ nhìn mãi không biết đọc, đành thở dài nói tránh đi: "Để mai lên lớp hỏi cô giáo con nhé".
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-block">
+        <a href="#registration" class="btn btn-pink scroll-to-register">TÔI MUỐN ĐĂNG KÝ HỌC THỬ MIỄN PHÍ CHO CON</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       EPIPHANY SECTION (Tập - Nhận diện sai lầm gốc)
+       ========================================================================== -->
+  <section class="epiphany-section section-padding" id="epiphany">
+    <div class="container">
+      <div class="epiphany-box">
+        <div class="epiphany-header">
+          <span class="epiphany-badge">Bí mật học tiếng Anh</span>
+          <h3>Tại Sao Con Học Mãi Vẫn Không Nói Được Tiếng Anh?</h3>
+        </div>
+
+        <div class="epiphany-comparison">
+          <!-- Cách học cũ -->
+          <div class="compare-card compare-card-wrong">
+            <h4>Tư Duy Học Cũ (Xem tiếng Anh như Môn Học)</h4>
+            <ul>
+              <li>Bắt trẻ 5-6 tuổi học bảng chữ cái, chép từ vựng kín vở.</li>
+              <li>Tập trung làm bài tập lý thuyết, điền từ vào chỗ trống trên giấy.</li>
+              <li>Bố mẹ áp dụng cách học nhồi nhét của người lớn cho trẻ em.</li>
+              <li><strong>Hậu quả:</strong> Con học vẹt, chán ghét học tiếng Anh từ sớm và sợ giao tiếp thực tế.</li>
+            </ul>
+          </div>
+
+          <!-- Phương pháp mới -->
+          <div class="compare-card compare-card-right">
+            <h4>Tư Duy Học Mới (Tiếp Cận Như Ngôn Ngữ)</h4>
+            <ul>
+              <li>Học đúng trình tự tự nhiên của não bộ: Nghe hiểu -> Nói -> Đọc viết sau.</li>
+              <li>Con ghi nhớ từ vựng thông qua hình ảnh, âm thanh, vận động và trò chơi tương tác.</li>
+              <li>Xây dựng thói quen giao tiếp hằng ngày thay vì áp lực học thuộc.</li>
+              <li><strong>Kết quả:</strong> Trẻ thích thú học tập, phát âm chuẩn tự nhiên và phản xạ nhanh nhạy.</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="epiphany-conclusion">
+          💡 <strong>Nguyên nhân gốc rễ:</strong> Phụ huynh đang xem tiếng Anh là một môn học cần nhồi nhét kiến thức, thay vì một ngôn ngữ cần được tiếp xúc tự nhiên từ sớm. Khi thay đổi tư duy này, việc học tiếng Anh của con sẽ trở nên nhẹ nhàng, hiệu quả và không còn là cuộc chiến ép học!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SOLUTION SECTION (Trụ cột đạo - 4 trụ cột)
+       ========================================================================== -->
+  <section class="solution-section section-padding" id="solution">
+    <div class="container">
+      <h2 class="section-title text-center">Giải Pháp Từ Phương Pháp Mới: Hệ Sinh Thái 4 Trụ Cột</h2>
+      <p class="section-subtitle text-center">Chúng tôi không dạy con học vẹt từ vựng, chúng tôi giúp con hình thành tình yêu ngôn ngữ và phản xạ giao tiếp tự nhiên.</p>
+
+      <div class="solution-grid">
+        <!-- Trụ cột 1 -->
+        <div class="solution-card">
+          <div class="solution-circle-icon">
+            <!-- Icon Nghe Nói -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+              <path d="M19 10v1a7 7 0 0 1-14 0v-1M12 19v4M8 23h8"/>
+            </svg>
+          </div>
+          <h3>Nghe trước - Nói trước</h3>
+          <p>Con được nghe ngữ âm chuẩn quốc tế để làm quen, sau đó phản xạ nói tự nhiên qua tương tác trước khi tiếp xúc với việc đọc viết hay ngữ pháp khô khan.</p>
+        </div>
+
+        <!-- Trụ cột 2 -->
+        <div class="solution-card">
+          <div class="solution-circle-icon">
+            <!-- Icon Trải Nghiệm / Trò chơi -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+              <line x1="6" y1="1" x2="6" y2="4"/>
+              <line x1="10" y1="1" x2="10" y2="4"/>
+              <line x1="14" y1="1" x2="14" y2="4"/>
+            </svg>
+          </div>
+          <h3>Học qua trải nghiệm</h3>
+          <p>Áp dụng công thức: Chơi + Hát + Kể chuyện + Vận động. Trẻ được nhìn quả táo thật, sờ quả táo, chơi trò tìm táo và gọi tên quả táo, giúp nhớ lâu trọn đời.</p>
+        </div>
+
+        <!-- Trụ cột 3 -->
+        <div class="solution-card">
+          <div class="solution-circle-icon">
+            <!-- Icon 15 Phút Đồng hồ -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3>15 phút tại nhà mỗi ngày</h3>
+          <p>Giải quyết vấn đề thiếu môi trường tiếng Anh ở quê. Khóa học thiết kế lộ trình ngắn gọn 15 phút nghe/xem tại nhà mỗi ngày để tạo phản xạ liên tục.</p>
+        </div>
+
+        <!-- Trụ cột 4 -->
+        <div class="solution-card">
+          <div class="solution-circle-icon">
+            <!-- Icon Đồng hành cùng bố mẹ (Điện thoại/Zalo) -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+              <line x1="12" y1="18" x2="12.01" y2="18"/>
+            </svg>
+          </div>
+          <h3>Bố mẹ đồng hành siêu dễ</h3>
+          <p>Không cần biết tiếng Anh. Bố mẹ chỉ cần nhận video hướng dẫn và checklist ngắn qua Zalo, mở điện thoại cho con nghe và động viên con là con tự tiến bộ.</p>
+        </div>
+      </div>
+
+      <div class="solution-desc-box">
+        💬 <strong>Lời hứa chuyển hóa:</strong> Chúng tôi không cố gắng nhồi nhét để biến trẻ 5-6 tuổi thành những học sinh giỏi ngữ pháp. Chúng tôi xây dựng tình yêu ngôn ngữ, phản xạ giao tiếp tự nhiên và nền tảng vững chắc trong giai đoạn vàng của con. Để khi bước vào lớp 1, trẻ tự tin sử dụng tiếng Anh như công cụ khám phá thế giới!
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ROADMAP & STEPS SECTION (3 Bước trở thành học viên & Lộ trình như ảnh 2)
+       ========================================================================== -->
+  <section class="roadmap-section section-padding" id="roadmap">
+    <div class="container roadmap-grid">
+      <!-- 3 Bước trở thành học viên (Cột bên trái) -->
+      <div class="roadmap-steps">
+        <h3>3 BƯỚC ĐỂ TRỞ THÀNH HỌC VIÊN</h3>
+        <div class="steps-list">
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Đăng ký tư vấn và nhận lộ trình</h4>
+              <p>Phụ huynh điền thông tin đăng ký nhanh trên website để đội ngũ tư vấn liên hệ và gửi lộ trình phù hợp tuổi của con.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Nhận lịch hẹn học thử trải nghiệm</h4>
+              <p>Con sẽ được tham gia 2 buổi học thử hoàn toàn miễn phí cùng giáo viên để đánh giá mức độ tiếp thu và độ nhạy bén.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Nhận kết quả đánh giá và xếp lớp</h4>
+              <p>Giáo viên gửi nhận xét chi tiết và xếp lớp học phù hợp với năng lực phản xạ, thói quen học tập của con.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lộ trình học tập dạng bảng màu hồng (Cột bên phải) -->
+      <div class="roadmap-table-wrapper">
+        <h3>LỘ TRÌNH PHÁT TRIỂN 3 THÁNG ĐẦU TIÊN</h3>
+        <table class="roadmap-table">
+          <thead>
+            <tr>
+              <th width="30%">Giai đoạn</th>
+              <th width="70%">Kết quả đầu ra cụ thể cam kết</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="month-col">Tháng thứ 1</td>
+              <td>Con khơi dậy tình yêu ngôn ngữ, tự giác lấy balo đi học mà không cần ép. Làm quen ngữ âm chuẩn quốc tế, ghi nhớ từ vựng cơ bản thông qua các bài hát vui nhộn.</td>
+            </tr>
+            <tr>
+              <td class="month-col">Tháng thứ 2</td>
+              <td>Con nghe quen và phản xạ nhanh với các chủ đề gần gũi như màu sắc, con vật, các bộ phận cơ thể. Con mạnh dạn hơn, dám nói tiếng Anh, không còn rụt rè.</td>
+            </tr>
+            <tr>
+              <td class="month-col">Tháng thứ 3</td>
+              <td>Con tự tin giới thiệu bản thân bằng câu đơn giản (tên, tuổi, gia đình), phát âm chuẩn từ vựng, tự tin tuyệt đối về mặt tâm lý sẵn sàng bước vào lớp 1.</td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <div style="margin-top: 30px; text-align: center;">
+          <a href="#registration" class="btn btn-green scroll-to-register" style="padding: 12px 24px;">ĐĂNG KÝ HỌC THỬ MIỄN PHÍ NGAY</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROGRAMS LIST SECTION (Các chương trình học tại trung tâm như ảnh 2)
+       ========================================================================== -->
+  <section class="programs-section section-padding">
+    <div class="container">
+      <h2 class="section-title text-center">Các Lộ Trình Học Tại Học Viện</h2>
+      <p class="section-subtitle text-center">Chúng tôi đồng hành cùng con từ những năm đầu đời cho đến các cột mốc học tập quan trọng phía trước.</p>
+
+      <div class="programs-grid">
+        <!-- Lộ trình 1 -->
+        <div class="program-card-item">
+          <h4>Tiếng Anh Mầm Non (5-6 tuổi)</h4>
+          <span class="program-badge-btn scroll-to-register">Tìm hiểu</span>
+        </div>
+        <!-- Lộ trình 2 -->
+        <div class="program-card-item">
+          <h4>Tiếng Anh Chuyên Tiểu Học (6-11 tuổi)</h4>
+          <span class="program-badge-btn scroll-to-register">Tìm hiểu</span>
+        </div>
+        <!-- Lộ trình 3 -->
+        <div class="program-card-item">
+          <h4>Tiếng Anh Chuyên THCS (11-15 tuổi)</h4>
+          <span class="program-badge-btn scroll-to-register">Tìm hiểu</span>
+        </div>
+        <!-- Lộ trình 4 -->
+        <div class="program-card-item">
+          <h4>Tiếng Anh Luyện Thi IELTS</h4>
+          <span class="program-badge-btn scroll-to-register">Tìm hiểu</span>
+        </div>
+        <!-- Lộ trình 5 -->
+        <div class="program-card-item">
+          <h4>Tiếng Anh Giao Tiếp Chuyên Nghiệp</h4>
+          <span class="program-badge-btn scroll-to-register">Tìm hiểu</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ACHIEVEMENTS SECTION (Thành tựu như ảnh 3)
+       ========================================================================== -->
+  <section class="achievements-section section-padding">
+    <div class="container">
+      <h2 class="section-title">GLOBAL CONNECT ACADEMY: VÌ GIÁO DỤC VÙNG QUÊ</h2>
+      <p class="section-subtitle">Chất lượng giảng dạy chuẩn quốc tế, thu hẹp khoảng cách giáo dục giữa nông thôn và thành phố.</p>
+
+      <div class="achievements-grid">
+        <!-- Thành tựu 1 -->
+        <div class="achievement-item">
+          <div class="achievement-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <h4>10+ Năm Kinh Nghiệm</h4>
+          <p>Đồng hành cùng phát triển giáo dục tiếng Anh tại các khu vực ngoại thành và thị trấn.</p>
+        </div>
+
+        <!-- Thành tựu 2 -->
+        <div class="achievement-item">
+          <div class="achievement-circle">
+            <!-- Khuê văn các / Biểu tượng giáo dục -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 21h18M3 10h18M5 10V21M19 10V21M12 2L3 7h18l-9-5z"/>
+            </svg>
+          </div>
+          <h4>Học Phương Pháp Mới</h4>
+          <p>100% giáo trình được chuyển giao chuẩn tự nhiên, dễ tiếp thu cho học sinh nông thôn.</p>
+        </div>
+
+        <!-- Thành tựu 3 -->
+        <div class="achievement-item">
+          <div class="achievement-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c0 2 2.5 3 6 3s6-1 6-3v-5"/>
+            </svg>
+          </div>
+          <h4>Đội Ngũ Tâm Huyết</h4>
+          <p>Các thầy cô giáo giàu kinh nghiệm sư phạm mầm non, hiểu tâm lý trẻ nhút nhát.</p>
+        </div>
+
+        <!-- Thành tựu 4 -->
+        <div class="achievement-item">
+          <div class="achievement-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h4>2.000+ Phụ Huynh Tin Dùng</h4>
+          <p>Học sinh tiến bộ vượt bậc, xóa tan hoàn toàn nỗi sợ học tiếng Anh ngay tại quê nhà.</p>
+        </div>
+      </div>
+
+      <div class="cta-block">
+        <a href="#registration" class="btn btn-pink scroll-to-register">ĐĂNG KÝ HỌC THỬ MIỄN PHÍ CHO BÉ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       BRANCH & REGISTRATION BOX (Chọn chi nhánh như ảnh 3)
+       ========================================================================== -->
+  <section class="branch-section section-padding">
+    <div class="container">
+      <div class="branch-box">
+        <!-- Trái: Form chọn chi nhánh -->
+        <div class="branch-content">
+          <h3>HỆ THỐNG LỚP HỌC GLOBAL CONNECT ACADEMY</h3>
+          <p>Chúng tôi đã có mặt tại nhiều địa phương để đồng hành cùng các con học tập thuận tiện nhất gần nhà.</p>
+          
+          <div class="branch-selector-form">
+            <select id="branchSelect">
+              <option value="" disabled selected>Chọn khu vực của bạn</option>
+              <option value="hn">Hà Nội (Khu vực ngoại thành)</option>
+              <option value="haiduong">Hải Dương (Khu vực thị trấn/huyện)</option>
+              <option value="thaibinh">Thái Bình (Khu vực thị trấn/huyện)</option>
+              <option value="namdinh">Nam Định (Khu vực thị trấn/huyện)</option>
+              <option value="thanhhoa">Thanh Hóa (Khu vực thị trấn/huyện)</option>
+              <option value="nghean">Nghệ An (Khu vực thị trấn/huyện)</option>
+            </select>
+          </div>
+          <p id="branchDetailText" style="margin-top: 15px; font-size: 0.85rem; color: var(--text-muted);">Vui lòng chọn chi nhánh gần bạn để xem địa chỉ cụ thể.</p>
+        </div>
+
+        <!-- Phải: Hình ảnh trẻ em (Sử dụng ảnh đã tạo) -->
+        <div class="branch-image">
+          <img src="images/register_kids.png" alt="Các bạn nhỏ vui tươi đi học tiếng Anh" width="500">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TESTIMONIALS SECTION (Youtube thumbs & Testimonials như ảnh 4)
+       ========================================================================== -->
+  <section class="testimonials-section section-padding" id="testimonials">
+    <div class="container">
+      <h2 class="section-title text-center">Chia Sẻ Thực Tế Từ Phụ Huynh Tại Địa Phương</h2>
+      <p class="section-subtitle text-center">Niềm vui lớn nhất của chúng tôi là được nhìn thấy sự thay đổi vượt trội của các con và sự an lòng của bố mẹ.</p>
+
+
+      <!-- 3 video Facebook dạng click-to-load để tối ưu hiệu năng -->
+      <div class="video-thumbnails-grid">
+        <div class="fb-video-card lazy-video" data-src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1705294003805724%2F&show_text=false&width=560&autoplay=1">
+          <div class="video-placeholder">
+            <div class="video-play-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"/>
+              </svg>
+            </div>
+            <div class="video-placeholder-info">XEM CẢM NHẬN CHỊ ĐÌNH HƯNG</div>
+          </div>
+        </div>
+        <div class="fb-video-card lazy-video" data-src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F900225489748610%2F&show_text=false&width=560&autoplay=1">
+          <div class="video-placeholder">
+            <div class="video-play-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"/>
+              </svg>
+            </div>
+            <div class="video-placeholder-info">XEM CẢM NHẬN CHỊ KIỀU LỤA</div>
+          </div>
+        </div>
+        <div class="fb-video-card lazy-video" data-src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1179775720942135%2F&show_text=false&width=560&autoplay=1">
+          <div class="video-placeholder">
+            <div class="video-play-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"/>
+              </svg>
+            </div>
+            <div class="video-placeholder-info">XEM CẢM NHẬN CHỊ MAI THANH</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Testimonials thẻ card -->
+      <div class="testimonials-grid">
+        <!-- Phụ huynh 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-user">
+            <div class="testimonial-avatar">H</div>
+            <div class="testimonial-user-info">
+              <h4>Chị Đình Hưng</h4>
+              <p>Phụ huynh bé Đức Minh (5.5 tuổi) tại Nam Định</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "Trước đây tôi lo lắm vì quanh đây chẳng có trung tâm nào dạy bài bản, toàn bắt viết chữ chép từ vựng rồi về nhà cháu lại quên sạch. Từ khi cho cháu học ở đây theo phương pháp mới này, cháu mê lắm. Tối nào cháu cũng tự lấy thẻ flashcard ra chơi và đòi mẹ mở Zalo bài học. Con phản xạ nói rất nhanh, phát âm chuẩn hơn cả mẹ học ngày xưa."
+          </p>
+        </div>
+
+        <!-- Phụ huynh 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-user">
+            <div class="testimonial-avatar">L</div>
+            <div class="testimonial-user-info">
+              <h4>Chị Kiều Lụa</h4>
+              <p>Phụ huynh bé Gia Bảo (6 tuổi) tại Thái Bình</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "Vợ chồng tôi làm nông bận tối ngày, tiếng Anh thì không biết một chữ nào để kèm cặp con. Rất may là cô giáo gửi video hướng dẫn và bài tập nhỏ qua Zalo cực dễ hiểu. Chỉ cần 15 phút rảnh rỗi buổi tối mở điện thoại cùng con chơi là cháu thuộc bài luôn. Cháu vào lớp 1 tự tin hẳn, cô giáo khen phát âm chuẩn phản xạ nhanh."
+          </p>
+        </div>
+
+        <!-- Phụ huynh 3 -->
+        <div class="testimonial-card">
+          <div class="testimonial-user">
+            <div class="testimonial-avatar">T</div>
+            <div class="testimonial-user-info">
+              <h4>Chị Mai Thanh</h4>
+              <p>Phụ huynh bé Ngọc Hà (5 tuổi) tại Hải Dương</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "Tôi luôn lo con ở quê sẽ thua thiệt so với các bạn trên phố. Quyết định đầu tư cho con học từ 5 tuổi theo cách học phản xạ tự nhiên này là sáng suốt nhất. Không còn cảnh khóc lóc ép học nữa, con tự học vì thích. Bé nói tiếng Anh tự nhiên như tiếng Việt, nhiều hôm xem hoạt hình tiếng Anh con tự dịch lại cho mẹ hiểu, tôi rất tự hào."
+          </p>
+        </div>
+      </div>
+
+      <div class="cta-block">
+        <a href="#registration" class="btn btn-pink scroll-to-register">ĐĂNG KÝ HỌC THỬ MIỄN PHÍ CHO BÉ NGAY</a>
+      </div>
+
+      <!-- Đối tác logo ở chân trang -->
+      <div class="partners-block">
+        <h5>ĐỐI TÁC CHẤT LƯỢNG ĐỒNG HÀNH</h5>
+        <div class="partners-logos">
+          <img src="images/cambridge.png" alt="Cambridge Assessment English" class="partner-logo">
+          <img src="images/oxford.png" alt="Oxford University Press" class="partner-logo">
+          <img src="images/english_uk.png" alt="Member English UK" class="partner-logo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chatbot widget root -->
+  <div id="chatbot-root"></div>
+
+  <!-- ==========================================================================
+       FAQ SECTION (Tháo gỡ các rào cản)
+       ========================================================================== -->
+  <section class="faq-section section-padding" id="faq">
+    <div class="container">
+      <h2 class="section-title text-center">Bố Mẹ Hỏi - Học Viện Trả Lời</h2>
+      <p class="section-subtitle text-center">Tháo gỡ những băn khoăn, nghi ngờ thường gặp nhất của phụ huynh trước khi cho con học tập.</p>
+
+      <div class="faq-list">
+        <!-- Câu hỏi 1 -->
+        <div class="faq-item">
+          <div class="faq-question">Con tôi chuẩn bị vào lớp 1, học tiếng Anh sớm quá con có bị quá tải không?</div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Dạ hoàn toàn không quá tải ạ. Khoa học chứng minh 5-6 tuổi là "giai đoạn vàng" não bộ trẻ sẵn sàng tiếp nhận ngôn ngữ một cách tự nhiên nhất. Học sớm lúc này con không cần học ngữ pháp nặng nề mà học thông qua bài hát, trò chơi, phản xạ tự nhiên. Cách học này giúp bé cảm thấy vui vẻ, giải tỏa áp lực, tăng sự tự tin và chuẩn bị tốt nhất về cả tư duy lẫn tâm lý trước khi bước vào lớp 1.
+            </div>
+          </div>
+        </div>
+
+        <!-- Câu hỏi 2 -->
+        <div class="faq-item">
+          <div class="faq-question">Bố mẹ ở quê đi làm bận rộn, lại không biết tiếng Anh thì làm sao giúp con học tốt?</div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Bố mẹ hoàn toàn không cần biết tiếng Anh hay ngồi dạy con. Phương pháp của chúng tôi cung cấp các video ngắn, checklist hoạt động siêu đơn giản qua Zalo hàng ngày. Khi đi làm về, bố mẹ chỉ cần dành ra 10 - 15 phút mở điện thoại cho con nghe và chơi cùng con những trò chơi nhỏ được thiết kế sẵn. Bố mẹ đóng vai trò là người đồng hành, khích lệ chứ không phải là người thầy giáo thứ hai của con.
+            </div>
+          </div>
+        </div>
+
+        <!-- Câu hỏi 3 -->
+        <div class="faq-item">
+          <div class="faq-question">Tôi sợ đóng tiền học phí xong mà con học không hiệu quả thì phí tiền?</div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Để tháo gỡ hoàn toàn lo lắng này, học viện hỗ trợ chương trình <strong>HỌC THỬ 2 BUỔI TRẢI NGHIỆM MIỄN PHÍ</strong>. Bố mẹ sẽ được trực tiếp quan sát con học, xem con có hứng thú với giáo trình hay giáo viên không và thấy sự thay đổi phản xạ của con sau 2 buổi. Chỉ khi bố mẹ cảm thấy hài lòng và nhìn thấy tính hiệu quả thực tế thì mới quyết định đăng ký chính thức.
+            </div>
+          </div>
+        </div>
+
+        <!-- Câu hỏi 4 -->
+        <div class="faq-item">
+          <div class="faq-question">Học ở quê thì giáo viên và giáo trình có tốt bằng trên thành phố lớn không?</div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Dạ chất lượng giáo trình và phương pháp của chúng tôi đồng bộ 100% trên toàn hệ thống, kể cả chi nhánh ở các huyện ngoại thành. Chương trình sử dụng các tài liệu chuẩn quốc tế kết hợp công nghệ video học liệu trực quan, giúp các bé ở quê vẫn tiếp cận với chất lượng giáo dục tương đương và có cùng đầu ra xuất sắc như học sinh ở thành phố.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==========================================================================
+           SURVEY REGISTER FORM (Khảo sát nhu cầu & Đăng ký chi tiết)
+           ========================================================================== -->
+      <div class="survey-section" id="surveyRegistration">
+        <div class="survey-container">
+          <div class="survey-header">
+            <h3>BẢNG KHẢO SÁT NHU CẦU & ĐĂNG KÝ HỌC THỬ</h3>
+            <p>Ba mẹ vui lòng hoàn thành khảo sát ngắn dưới đây để học viện chuẩn bị lộ trình học thử phù hợp nhất cho bé.</p>
+          </div>
+          <form class="survey-form" id="surveyForm">
+            <!-- Câu 1 -->
+            <div class="survey-group">
+              <label for="surveyChildInfo">1. Bé nhà mình tên gì và đang học lớp mấy? <span class="required">*</span></label>
+              <input type="text" id="surveyChildInfo" placeholder="Ví dụ: Bé Minh, 5 tuổi, chưa đi học / đang học mầm non..." required>
+            </div>
+            
+            <!-- Câu 2 -->
+            <div class="survey-group">
+              <label for="surveyEnglishBefore">2. Ba/mẹ đang cho bé học tiếng Anh chưa? Nếu rồi thì học ở đâu ạ? <span class="required">*</span></label>
+              <select id="surveyEnglishBefore" required>
+                <option value="" disabled selected>Chọn câu trả lời...</option>
+                <option value="Chưa học">Chưa học</option>
+                <option value="Học app">Học app</option>
+                <option value="Học trung tâm">Học trung tâm</option>
+                <option value="Học online">Học online</option>
+              </select>
+            </div>
+            
+            <!-- Câu 3 -->
+            <div class="survey-group">
+              <label for="surveyExpectation">3. Điều ba/mẹ mong muốn nhất khi cho bé học tiếng Anh là gì? <span class="required">*</span></label>
+              <select id="surveyExpectation" required>
+                <option value="" disabled selected>Chọn câu trả lời...</option>
+                <option value="Bé nghe hiểu được">Bé nghe hiểu được</option>
+                <option value="Bé nói được">Bé nói được</option>
+                <option value="Bé yêu thích tiếng Anh từ sớm">Bé yêu thích tiếng Anh từ sớm</option>
+              </select>
+            </div>
+            
+            <!-- Câu 4 (Thông tin phụ huynh) -->
+            <div class="survey-group survey-row-2">
+              <div>
+                <label for="surveyParentName">4a. Tên ba/mẹ là gì? <span class="required">*</span></label>
+                <input type="text" id="surveyParentName" placeholder="Tên của ba / mẹ..." required>
+              </div>
+              <div>
+                <label for="surveyParentPhone">4b. Số Zalo/điện thoại nhận thông tin? <span class="required">*</span></label>
+                <input type="tel" id="surveyParentPhone" placeholder="Số điện thoại Zalo..." required>
+              </div>
+            </div>
+            
+            <!-- Câu 5 -->
+            <div class="survey-group">
+              <label for="surveySchedule">5. Thời gian nào trong tuần ba/mẹ thấy thuận tiện nhất cho bé học? <span class="required">*</span></label>
+              <select id="surveySchedule" required>
+                <option value="" disabled selected>Chọn câu trả lời...</option>
+                <option value="Buổi sáng">Buổi sáng</option>
+                <option value="Chiều">Chiều</option>
+                <option value="Tối">Tối</option>
+                <option value="Cuối tuần">Cuối tuần</option>
+              </select>
+            </div>
+            
+            <div class="survey-submit">
+              <button type="submit" class="btn btn-pink">GỬI BẢNG KHẢO SÁT & ĐĂNG KÝ</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PAYMENT SECTION (Khu vực thanh toán tự động qua SePay QR)
+       ========================================================================== -->
+  <section class="payment-section section-padding" id="payment" style="background-color: #f9fdfa;">
+    <div class="container text-center">
+      <h2 class="section-title">THANH TOÁN HỌC PHÍ</h2>
+      <p class="section-subtitle">Vui lòng quét mã QR dưới đây bằng ứng dụng ngân hàng của bạn. Hệ thống sẽ tự động xác nhận sau khi chuyển khoản thành công.</p>
+      <div class="qr-code-wrapper" style="margin: 30px auto; max-width: 350px; padding: 25px; background: #ffffff; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+        <img src="https://qr.sepay.vn/img?acc=104878270070&bank=VietinBank&amount=&des=SEVQR&template=compact" alt="Mã QR thanh toán VietQR" style="width: 100%; height: auto; border-radius: 8px;">
+        <h4 style="margin-top: 20px; color: var(--text-color); font-weight: 700;">Chủ tài khoản: PHUNG VAN DOAN</h4>
+        <p style="margin-top: 5px; color: var(--text-muted);">Số tài khoản: <strong>104878270070</strong></p>
+        <p style="color: var(--text-muted);">Ngân hàng: VietinBank</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER (Chân trang - Nền xanh lá cây đậm thương hiệu)
+       ========================================================================== -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <!-- Cột 1: Thông tin học viện -->
+      <div class="footer-col footer-about">
+        <div class="footer-logo">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none" style="height: 40px; width: auto;">
+            <circle cx="25" cy="30" r="18" fill="#ffffff" />
+            <path d="M17 30 L22 35 L33 24" stroke="#006738" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="33" cy="22" r="6" fill="#e31c79" />
+            <text x="55" y="32" font-family="'Sora', sans-serif" font-size="16" font-weight="800" fill="#ffffff">GLOBAL</text>
+            <text x="55" y="46" font-family="'Sora', sans-serif" font-size="12" font-weight="700" fill="#e31c79">CONNECT ACADEMY</text>
+          </svg>
+        </div>
+        <p>Hệ thống học viện tiếng Anh chuyên biệt cho trẻ em 5-15 tuổi tại các địa phương ngoại thành và nông thôn Việt Nam.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon">f</a>
+          <a href="#" class="social-icon">yt</a>
+          <a href="#" class="social-icon">zlo</a>
+        </div>
+        <div class="footer-hotline">
+          📞 HOTLINE: 0982 669 239
+        </div>
+      </div>
+
+      <!-- Cột 2: Về chúng tôi -->
+      <div class="footer-col">
+        <h4>GIỚI THIỆU</h4>
+        <ul>
+          <li><a href="#">Về Global Connect Academy</a></li>
+          <li><a href="#">Sứ mệnh & Tầm nhìn</a></li>
+          <li><a href="#">Giải thưởng & Chứng nhận</a></li>
+          <li><a href="#">Đội ngũ chuyên môn</a></li>
+          <li><a href="#">Liên hệ & Tuyển dụng</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 3: Chương trình đào tạo -->
+      <div class="footer-col">
+        <h4>CHƯƠNG TRÌNH ĐÀO TẠO</h4>
+        <ul>
+          <li><a href="#">Khóa tiếng Anh Mầm Non (5-6 tuổi)</a></li>
+          <li><a href="#">Khóa tiếng Anh Tiểu Học (6-11 tuổi)</a></li>
+          <li><a href="#">Khóa tiếng Anh THCS (11-15 tuổi)</a></li>
+          <li><a href="#">Khóa tiếng Anh Luyện Thi IELTS</a></li>
+          <li><a href="#">Chương trình tiếng Anh hè bán trú</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 4: Hệ thống chi nhánh & Liên kết -->
+      <div class="footer-col">
+        <h4>LIÊN KẾT ĐÀO TẠO</h4>
+        <ul>
+          <li><a href="#">Hệ thống liên kết trường học</a></li>
+          <li><a href="#">Thư viện tài liệu tự học cho con</a></li>
+          <li><a href="#">Bí quyết dạy con của chuyên gia</a></li>
+          <li><a href="#">Chính sách bảo mật thông tin</a></li>
+        </ul>
+        <div class="footer-cert">
+          <!-- Logo thông báo bộ công thương tượng trưng -->
+          <img src="https://chinhsachonline.chinhphu.vn/Image/bocongthuong.png" alt="Đã thông báo Bộ Công Thương" onerror="this.src='https://icons.iconarchive.com/icons/custom-icon-design/flat-professional/48/Shield-icon.png'">
+        </div>
+      </div>
+    </div>
+
+    <!-- Bản quyền chân trang -->
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Global Connect Academy. All rights reserved. Công ty cổ phần giáo dục tiếng Anh Global Connect Việt Nam.</p>
+        <p style="margin-top: 10px; font-size: 0.7rem; opacity: 0.7;">Địa chỉ trụ sở chính: Xóm Đoài, thôn Cộng Hòa, Vật Lại, Hà Nội.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       POPUP THÔNG BÁO THÀNH CÔNG (Sau khi submit form)
+       ========================================================================== -->
+  <div class="popup-overlay" id="popupOverlay">
+    <div class="popup-content">
+      <button class="popup-close-btn" id="popupClose">&times;</button>
+      <div class="popup-icon">✓</div>
+      <h3>ĐĂNG KÝ HỌC THỬ THÀNH CÔNG!</h3>
+      <p>Chúc mừng bố mẹ đã nhận được ưu đãi 2 buổi học thử trải nghiệm miễn phí cùng phần quà bộ thẻ Flashcard từ vựng thông minh cho con.</p>
+      <p>Đội ngũ chuyên viên tư vấn của học viện sẽ liên hệ trực tiếp với bố mẹ qua số điện thoại Zalo trong vòng 24 giờ để xếp lịch hẹn phù hợp nhất.</p>
+      <button class="btn btn-green" id="popupCloseBtn" style="padding: 12px 24px;">XÁC NHẬN & ĐÓNG</button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       POPUP VIDEO MODAL (Xem video testimonial trực tiếp)
+       ========================================================================== -->
+  <div class="popup-overlay" id="videoPopupOverlay">
+    <div class="popup-content" style="max-width: 800px; padding: 20px;">
+      <button class="popup-close-btn" id="videoPopupClose">&times;</button>
+      <div class="video-wrapper" style="border: none; box-shadow: none;">
+        <iframe id="popupVideoIframe" src="" title="Video testimonial" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
